@@ -35,10 +35,4 @@ class Types
     public const MULTI_PAYMENT = 6;
 
     public const DELEGATE_RESIGNATION = 7;
-
-    public const HTLC_LOCK = 8;
-
-    public const HTLC_CLAIM = 9;
-
-    public const HTLC_REFUND = 10;
 }
