@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": "^8.5",
+        "php": "^8.2",
         "ext-gmp": "*",
         "simplito/elliptic-php": "^1.0.13"
     },
