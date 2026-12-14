@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "ext-gmp": "*",
         "brick/math": "^1.0",
         "kornrunner/keccak": "^1.1",
