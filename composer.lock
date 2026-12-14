@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "edaac9af3ba43ad2a0a3801ddadf67f1",
+    "content-hash": "562b2fde3c190218bb6481bbc31359c3",
     "packages": [
         {
             "name": "simplito/bigint-wrapper-php",
@@ -6047,7 +6047,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.2",
+        "php": "^8.3",
         "ext-gmp": "*"
     },
     "platform-dev": {},
