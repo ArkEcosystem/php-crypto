@@ -29,8 +29,8 @@
         "friendsofphp/php-cs-fixer": "^3.95",
         "graham-campbell/analyzer": "^5.1",
         "illuminate/support": "^13.0",
-        "pestphp/pest": "^5.4",
-        "phpunit/phpunit": "^13.4"
+        "pestphp/pest": "^3.8 || ^5.4",
+        "phpunit/phpunit": "^11.5 || ^13.4"
     },
     "autoload": {
         "psr-4": {
