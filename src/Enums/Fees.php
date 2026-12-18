@@ -35,10 +35,4 @@ class Fees
     public const MULTI_PAYMENT = '10000000';
 
     public const DELEGATE_RESIGNATION = '2500000000';
-
-    public const HTLC_LOCK = '10000000';
-
-    public const HTLC_CLAIM = '0';
-
-    public const HTLC_REFUND = '0';
 }

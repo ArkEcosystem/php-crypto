@@ -40,9 +40,6 @@ class Deserializer
         Types\IPFS::class,
         Types\MultiPayment::class,
         Types\DelegateResignation::class,
-        Types\HtlcLock::class,
-        Types\HtlcClaim::class,
-        Types\HtlcRefund::class,
     ];
 
     /**

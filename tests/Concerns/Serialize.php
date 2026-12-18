@@ -16,9 +16,6 @@ namespace ArkEcosystem\Tests\Crypto\Concerns;
 use ArkEcosystem\Crypto\Transactions\Serializer;
 use ArkEcosystem\Crypto\Transactions\Types\DelegateRegistration;
 use ArkEcosystem\Crypto\Transactions\Types\DelegateResignation;
-use ArkEcosystem\Crypto\Transactions\Types\HtlcClaim;
-use ArkEcosystem\Crypto\Transactions\Types\HtlcLock;
-use ArkEcosystem\Crypto\Transactions\Types\HtlcRefund;
 use ArkEcosystem\Crypto\Transactions\Types\IPFS;
 use ArkEcosystem\Crypto\Transactions\Types\MultiPayment;
 use ArkEcosystem\Crypto\Transactions\Types\MultiSignatureRegistration;
@@ -37,9 +34,6 @@ trait Serialize
         IPFS::class,
         MultiPayment::class,
         DelegateResignation::class,
-        HtlcLock::class,
-        HtlcClaim::class,
-        HtlcRefund::class,
     ];
 
     public function assertSerialized(array $fixture): void
